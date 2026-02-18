@@ -14,7 +14,8 @@
     "web-vitals": "^2.1.4",
     "axios":"^1.13.2",
     "json-2-csv":"^5.5.10",
-    "json-csv":"^4.0.21"
+    "json-csv":"^4.0.21",
+    "socket.io-client":"^4.8.1"
   },
   "scripts": {
     "predeploy": "npm run build",
